@@ -1,0 +1,3 @@
+# Optional: only needed for the scikit-learn DGA classifier (FR4 optional module)
+-r requirements.txt
+scikit-learn>=1.3
